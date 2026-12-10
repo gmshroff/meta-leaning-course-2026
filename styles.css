@@ -2,6 +2,8 @@
 * { box-sizing:border-box; }
 html { scroll-behavior:smooth; scroll-padding-top:4rem; }
 body { margin:0; color:var(--ink); background:var(--paper); font:1rem/1.65 Georgia, "Times New Roman", serif; }
+body::before { content:"DRAFT"; position:fixed; top:50%; left:50%; z-index:0; color:var(--navy); font:700 clamp(4.5rem,18vw,14rem)/1 Arial,Helvetica,sans-serif; letter-spacing:.08em; opacity:.055; pointer-events:none; transform:translate(-50%,-50%) rotate(-28deg); white-space:nowrap; }
+body > :not(script) { position:relative; z-index:1; }
 .wrap { width:min(100% - 2.5rem, 58rem); margin-inline:auto; }
 .skip-link { position:absolute; left:1rem; top:-4rem; z-index:10; padding:.65rem 1rem; background:#fff; color:var(--navy); border:2px solid var(--navy); }
 .skip-link:focus { top:1rem; }
