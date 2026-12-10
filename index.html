@@ -49,7 +49,7 @@
           <thead><tr><th scope="col">#</th><th scope="col">Date</th><th scope="col">Topic and milestones</th><th scope="col">Readings</th></tr></thead>
           <tbody>
             <tr><th scope="row">1</th><td>Mon 11 Jan</td><td>What is learned in meta-learning? Task distributions, support/query sets, and inner/outer loops</td><td><a href="#ref-1">[1]</a></td></tr>
-            <tr><th scope="row">2</th><td>Thu 14 Jan</td><td>Numerai and ARC-AGI-3: delayed prediction outcomes versus feedback from actions</td><td><a href="#ref-n">[N]</a>, <a href="#ref-27">[27]</a></td></tr>
+            <tr><th scope="row">2</th><td>Thu 14 Jan</td><td>Numerai and ARC-AGI-3: delayed prediction outcomes versus feedback from actions</td><td><a href="#ref-n">[N]</a>, <a href='#ref-a'></a>[A]</a>, <a href="#ref-27">[27]</a></td></tr>
             <tr><th scope="row">3</th><td>Mon 18 Jan</td><td>Metric-based meta-learning and Prototypical Networks</td><td><a href="#ref-2">[2]</a></td></tr>
             <tr><th scope="row">4</th><td>Thu 21 Jan</td><td>Optimization-based meta-learning and MAML. <strong>Quiz 1</strong></td><td><a href="#ref-3">[3]</a></td></tr>
             <tr><th scope="row">5</th><td>Thu 28 Jan</td><td>Model-based and in-context meta-learning: fast weights, memory, and examples</td><td><a href="#ref-4">[4]</a>, <a href="#ref-5">[5]</a></td></tr>
@@ -66,14 +66,14 @@
             <tr><th scope="row">16</th><td>Thu 18 Mar</td><td>AlgoEvolve and EvoX: meta-evolution of prompts and search strategies. <strong>Quiz 4</strong></td><td><a href="#ref-20">[20]</a>, <a href="#ref-21">[21]</a></td></tr>
             <tr><th scope="row">17</th><td>Mon 29 Mar</td><td>Meta-Harness: optimizing memory, retrieval, tools, and control flow</td><td><a href="#ref-22">[22]</a></td></tr>
             <tr><th scope="row">18</th><td>Thu 1 Apr</td><td>AutoSaddler and HarnessOpt-Bench: failure traces and held-out evaluation</td><td><a href="#ref-23">[23]</a>, <a href="#ref-24">[24]</a></td></tr>
-            <tr><th scope="row">19</th><td>Mon 5 Apr</td><td>Agentic AutoML for tabular data: whole pipelines versus generated components. <strong>Quiz 5</strong></td><td><a href="#ref-25">[25]</a>, <a href="#ref-26">[26]</a></td></tr>
+            <tr><th scope="row">19</th><td>Mon 5 Apr</td><td>Agentic AutoML for tabular data: pipelines versus generated components. <strong>Quiz 5</strong></td><td><a href="#ref-25">[25]</a>, <a href="#ref-26">[26]</a></td></tr>
             <tr><th scope="row">20</th><td>Thu 8 Apr</td><td>When does a search procedure transfer? Freezing, budget matching, and fresh episodes</td><td><a href="#ref-10">[10]</a>, <a href="#ref-21">[21]</a>, <a href="#ref-24">[24]</a></td></tr>
             <tr><th scope="row">21</th><td>Mon 12 Apr</td><td>Conceptual synthesis: predictor, search policy, and harness. <strong>Assignment 2 due. Quiz 6</strong></td><td><a href="#ref-12">[12]</a>, <a href="#ref-20">[20]</a>, <a href="#ref-22">[22]</a>, <a href="#ref-25">[25]</a>, <a href="#ref-26">[26]</a></td></tr>
-            <tr><th scope="row">22</th><td>Thu 22 Apr</td><td>ARC-AGI-3 revisited: exploration, memory, and Tufa Labs’ emulator</td><td><a href="#ref-27">[27]</a>, <a href="#ref-28">[28]</a></td></tr>
-            <tr><th scope="row">23</th><td>Mon 26 Apr</td><td>Course synthesis: adaptation in weights, context, prompts, search strategies, and harnesses</td><td><a href="#ref-1">[1]</a>, <a href="#ref-8">[8]</a>, <a href="#ref-21">[21]</a>, <a href="#ref-22">[22]</a>, <a href="#ref-29">[29]</a></td></tr>
-            <tr><th scope="row">24</th><td>Thu 29 Apr</td><td><strong>Student presentations I</strong></td><td>—</td></tr>
-            <tr><th scope="row">25</th><td>Mon 3 May</td><td><strong>Student presentations II</strong></td><td>—</td></tr>
-            <tr><th scope="row">26</th><td>Tue 4 May</td><td><strong>Student presentations III</strong> · Thursday timetable</td><td>—</td></tr>
+            <tr><th scope="row">22</th><td>Thu 22 Apr</td><td><strong>Student presentations I</strong></td><td>—</td></tr>
+            <tr><th scope="row">23</th><td>Mon 26 Apr</td><td><strong>Student presentations II</strong></td><td>—</td></tr>
+            <tr><th scope="row">24</th><td>Thu 29 Apr</td><td><strong>Student presentations III</strong></td><td>—</td></tr>
+            <tr><th scope="row">25</th><td>Mon 3 May</td><td>ARC-AGI-3 revisited: exploration, memory, and Tufa Labs’ emulator</td><td><a href="#ref-27">[27]</a>, <a href="#ref-28">[28]</a></td></tr>
+            <tr><th scope="row">26</th><td>Tue 4 May</td><td>Course synthesis: adaptation in weights, context, prompts, search strategies, and harnesses · Thursday timetable</td><td><a href="#ref-1">[1]</a>, <a href="#ref-8">[8]</a>, <a href="#ref-21">[21]</a>, <a href="#ref-22">[22]</a>, <a href="#ref-29">[29]</a></td></tr>
           </tbody>
         </table>
       </div>
@@ -85,7 +85,7 @@
       <article class="assignment"><h3>Assignment 1 — Establish a trustworthy Numerai baseline</h3><p class="dates">Released 1 February · Due 18 February</p><p>Example (only for reference): Compare a fixed LightGBM model with rolling retraining, or recency weighting and an MLP/LSTM with MAML etc. Use date-based walk-forward splits, respect label availability, and report per-date CORR and performance across time blocks.</p></article>
       <article class="assignment"><h3>Assignment 2 — Test one way to improve the search</h3><p class="dates">Released 8 March · Due 12 April</p><p>Reuse Assignment 1’s evaluator. Example (only for reference): Compare conventional HPO and fixed-prompt LLM search with one intervention: an evolved mutation prompt, richer trial retrieval in the harness, or agent-generated pipeline components selected by HPO. Match search budgets and evaluate transfer on later replay episodes.</p></article>
       <p>Students submit both assignments by their due dates. Submissions are unmarked: <strong>Quiz 3 on 18 February assesses Assignment 1</strong>, and <strong>Quiz 6 on 12 April assesses Assignment 2</strong>.</p>
-      <p>On 29 April, 3 May, and 4 May, each team gives one gr talk, relying <em>only</em> on <em>handwritten</em> notes, covering both assignments: its baseline and evaluation choices, the search intervention, evidence from later episodes, and one failure or limitation.</p>
+      <p>On 22 April, 26 April, and 29 April, each team gives one gr talk, relying <em>only</em> on <em>handwritten</em> notes, covering both assignments: its baseline and evaluation choices, the search intervention, evidence from later episodes, and one failure or limitation.</p>
     </section>
 
     <section id="references" aria-labelledby="references-title">
@@ -99,8 +99,11 @@
         <li id="ref-21">Liu et al., <a href="https://arxiv.org/abs/2602.23413">EvoX</a></li><li id="ref-22">Lee et al., <a href="https://arxiv.org/abs/2603.28052">Meta-Harness</a></li><li id="ref-23">Park et al., <a href="https://arxiv.org/abs/2608.23041">AutoSaddler</a></li><li id="ref-24">Ursekar et al., <a href="https://arxiv.org/abs/2608.06301v2">HarnessOpt-Bench</a></li><li id="ref-25">Kitharidis et al., <a href="https://arxiv.org/abs/2608.16416">Evolving Executable Pipeline Programs for AutoML with Language Models</a></li><li id="ref-26">Sergazinov et al., <a href="https://arxiv.org/abs/2609.16309">Agentic Search Spaces for Tabular Machine Learning</a></li>
         <li id="ref-27">ARC Prize Foundation, <a href="https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf">ARC-AGI-3 Technical Report</a></li><li id="ref-28">ARC Prize Foundation, <a href="https://arcprize.org/blog/arc-prize-2026-results-analysis">ARC Prize 2026 Results and Analysis, including the Tufa Labs case</a></li><li id="ref-29">Liu et al., <a href="https://arxiv.org/abs/2606.01770">Adaptive Auto-Harness</a></li>
       </ol>
-      <div id="ref-n" class="resource-box"><h3>[N] Numerai Classic resources</h3><ul><li><a href="https://numer.ai/data">Dataset downloads</a></li><li><a href="https://docs.numer.ai/numerai-tournament/data">Data documentation</a></li><li><a href="https://docs.numer.ai/numerai-tournament/scoring">Scoring</a></li><li><a href="https://docs.numer.ai/numerai-tournament/submissions">Live submissions</a></li></ul><h3>[A] ARC-AGI-3 resources</h3><p><a href="https://arcprize.org/arc-agi/3">ARC-AGI-3 benchmark page, public games, and SDK links</a></p></div>
-    </section>
+      <div id="ref-n" class="resource-box"><h3>[N] Numerai Classic resources</h3><ul><li><a href="https://numer.ai/data">Dataset downloads</a></li><li><a href="https://docs.numer.ai/numerai-tournament/data">Data documentation</a></li><li><a href="https://docs.numer.ai/numerai-tournament/scoring">Scoring</a></li><li><a href="https://docs.numer.ai/numerai-tournament/submissions">Live submissions</a></li></ul></div>
+      <div id="ref-a" class="resource-box">
+        <h3>[A] ARC-AGI-3 resources</h3><p><a href="https://arcprize.org/arc-agi/3">ARC-AGI-3 benchmark page, public games, and SDK links</a></p>
+      </div>
+      </section>
   </main>
   <footer><div class="wrap">CSE618 · Meta-Learning · Winter 2027 · IIIT Delhi</div></footer>
   <script src="script.js"></script>
