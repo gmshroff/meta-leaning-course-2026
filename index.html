@@ -20,7 +20,7 @@
   </header>
 
   <nav class="site-nav" aria-label="Course sections">
-    <div class="wrap"><a href="#about">About</a><a href="#prerequisites">Prerequisites</a><a href="#evaluation">Evaluation</a><a href="#schedule">Schedule</a><a href="#assignments">Assignments</a><a href="#references">References</a></div>
+    <div class="wrap"><a href="#about">About</a><a href="#course-outcomes">Course Outcomes</a><a href="#prerequisites">Prerequisites</a><a href="#evaluation">Evaluation</a><a href="#schedule">Schedule</a><a href="#assignments">Assignments</a><a href="#tools">Tools</a><a href="#references">References</a></div>
   </nav>
 
   <main id="main" class="wrap">
@@ -28,6 +28,17 @@
       <h2 id="about-title">About</h2>
       <p>This course studies what can be learned about how to learn. It begins with metric-, optimization-, and model-based meta-learning, then covers continual learning, test-time adaptation, and in-context learning. The second half extends the same ideas to AutoML, LLM-driven program evolution, prompt meta-evolution, and agent harness optimization. The course also examines how models learn to direct their own weight updates, how demonstrations and verified feedback can be combined in post-training, and what evidence supports claims of recursive self-improvement.</p>
       <p>In Lecture 2, we introduce <strong>Numerai Classic</strong> and <strong>ARC-AGI-3</strong> together: Numerai is the setting for both assignments, while ARC-AGI-3 is a lecture case study in learning to learn <em>efficiently</em> in interactive settings.</p>
+    </section>
+
+    <section id="course-outcomes" aria-labelledby="course-outcomes-title">
+      <h2 id="course-outcomes-title">Course Outcomes</h2>
+      <p>By the end of the course, students will be able to:</p>
+      <ol>
+        <li><strong>Choose and apply traditional meta-learning methods</strong> when examples are scarce, data distributions shift, or feedback arrives during use.</li>
+        <li><strong>Apply traditional meta-learning and related tools to Numerai forecasting</strong> by using tabular foundation models and learning how to combine predictors across time, with leakage-aware walk-forward validation.</li>
+        <li><strong>Apply meta-evolution to agentic AutoML</strong> by using feedback from earlier trials to improve the prompts and harnesses that guide pipeline search.</li>
+        <li><strong>Connect traditional meta-learning, meta-evolution in AutoML, and foundation-model adaptation</strong> by explaining what each learns, what it adapts, and what transfers to new tasks.</li>
+      </ol>
     </section>
 
     <section id="prerequisites" aria-labelledby="prerequisites-title">
@@ -55,8 +66,8 @@
             <tr><th scope="row">5</th><td>Thu 28 Jan</td><td>Fast weights, hypernetworks, and in-context learning</td><td><a href="#ref-4">[4]</a>, <a href="#ref-5">[5]</a>, <a href="#ref-45">[45]</a>, <a href="#ref-46">[46]</a>, <a href="#ref-47">[47]</a></td></tr>
             <tr><th scope="row">6</th><td>Mon 1 Feb</td><td>Continual learning, forgetting, and concept drift <span class="badge">Assignment 1 released</span></td><td><a href="#ref-6">[6]</a>, <a href="#ref-7">[7]</a></td></tr>
             <tr><th scope="row">7</th><td>Thu 4 Feb</td><td>Test-time adaptation and LLM self-editing <span class="badge">Quiz 2</span></td><td><a href="#ref-8">[8]</a>, <a href="#ref-30">[30]</a>, <a href="#ref-31">[31]</a>, <a href="#ref-32">[32]</a>, <a href="#ref-48">[48]</a></td></tr>
-            <tr><th scope="row">8</th><td>Mon 8 Feb</td><td>Valid Numerai experiments: walk-forward splits, overlapping targets, and label availability</td><td><a href="#ref-9">[9]</a>, <a href="#ref-10">[10]</a>, <a href="#ref-29">[29]</a>, <a href="#ref-n">[N]</a></td></tr>
-            <tr><th scope="row">9</th><td>Thu 11 Feb</td><td>Numerai scoring, neutralization, and prospective evaluation</td><td><a href="#ref-10">[10]</a>, <a href="#ref-n">[N]</a></td></tr>
+            <tr><th scope="row">8</th><td>Mon 8 Feb</td><td>Numerai evaluation: walk-forward splits, overlapping targets, and TabPFN baselines</td><td><a href="#ref-9">[9]</a>, <a href="#ref-10">[10]</a>, <a href="#ref-29">[29]</a>, <a href="#ref-51">[51]</a>, <a href="#ref-52">[52]</a>, <a href="#ref-n">[N]</a></td></tr>
+            <tr><th scope="row">9</th><td>Thu 11 Feb</td><td>Numerai scoring, neutralization, and time-series models for ensemble weighting</td><td><a href="#ref-10">[10]</a>, <a href="#ref-29">[29]</a>, <a href="#ref-53">[53]</a>, <a href="#ref-n">[N]</a></td></tr>
             <tr><th scope="row">10</th><td>Mon 15 Feb</td><td>Conventional AutoML: random search and Auto-Sklearn 2.0</td><td><a href="#ref-11">[11]</a>, <a href="#ref-12">[12]</a></td></tr>
             <tr><th scope="row">11</th><td>Thu 18 Feb</td><td>AutoML-Zero and executable search spaces <span class="badge">Assignment 1 due</span> <span class="badge">Quiz 3</span></td><td><a href="#ref-13">[13]</a></td></tr>
             <tr><th scope="row">12</th><td>Mon 22 Feb</td><td>Conceptual synthesis: what adapts, and on what evidence?</td><td><a href="#ref-1">[1]</a>, <a href="#ref-3">[3]</a>, <a href="#ref-8">[8]</a>, <a href="#ref-12">[12]</a></td></tr>
@@ -82,10 +93,37 @@
 
     <section id="assignments" aria-labelledby="assignments-title">
       <h2 id="assignments-title">Assignments</h2>
-      <article class="assignment"><h3>Assignment 1 — Establish a trustworthy Numerai baseline</h3><p class="dates">Released 1 February · Due 18 February</p><p>Example (only for reference): Compare a fixed LightGBM model with rolling retraining, or recency weighting and an MLP/LSTM with MAML, Deep incremental learning etc. Use date-based walk-forward splits, respect label availability, and report per-date CORR and performance across time blocks.</p></article>
-      <article class="assignment"><h3>Assignment 2 — Test one way to improve the search</h3><p class="dates">Released 8 March · Due 12 April</p><p> Example (only for reference): Compare conventional HPO and fixed-prompt LLM search with one intervention: an evolved mutation prompt, richer trial retrieval in the harness, or agent-generated pipeline components selected by HPO. Match search budgets and evaluate transfer on later replay episodes.</p></article>
+      <article class="assignment"><h3>Assignment 1 — Establish a trustworthy Numerai baseline</h3><p class="dates">Released 1 February · Due 18 February</p><p>Example (only for reference): Compare a fixed LightGBM model with rolling retraining, or recency weighting and an MLP/LSTM with MAML, Deep incremental learning etc. Use date-based walk-forward splits, respect label availability, and report per-date CORR and performance across time blocks. See <a href="#tools">optional tools</a>.</p></article>
+      <article class="assignment"><h3>Assignment 2 — Test one way to improve the search</h3><p class="dates">Released 8 March · Due 12 April</p><p> Example (only for reference): Compare conventional HPO and fixed-prompt LLM search with one intervention: an evolved mutation prompt, richer trial retrieval in the harness, or agent-generated pipeline components selected by HPO. Match search budgets and evaluate transfer on later replay episodes. See <a href="#tools">optional tools</a>.</p></article>
       <p>Students submit both assignments by their due dates. Submissions are unmarked: <strong>Quiz 3 on 18 February assesses Assignment 1</strong>, and <strong>Quiz 6 on 12 April assesses Assignment 2</strong>.</p>
       <p>On 22 April, 26 April, and 29 April, each team gives one graded talk, relying <em>only</em> on <em>handwritten</em> notes, covering both assignments: its baseline and evaluation choices, the search intervention, evidence from later episodes, and one failure or limitation.</p>
+    </section>
+
+    <section id="tools" aria-labelledby="tools-title">
+      <h2 id="tools-title">Tools</h2>
+      <p class="section-intro">Public tools for independent exploration; the model and search options below are optional.</p>
+      <h3>Assignment 1 — Numerai, tabular models, and ensembles</h3>
+      <ul>
+        <li><a href="https://github.com/numerai/NumerAPI">NumerAPI</a> for dataset access.</li>
+        <li><a href="https://github.com/numerai/numerai-tools">numerai-tools</a> for scoring.</li>
+        <li><a href="https://github.com/lightgbm-org/LightGBM">LightGBM</a> for a fixed baseline.</li>
+        <li><a href="https://github.com/PriorLabs/tabpfn">TabPFN</a> and <a href="https://github.com/soda-inria/tabicl">TabICLv2</a> for direct cross-sectional prediction; compare with LightGBM using the same features, historical rows, and walk-forward dates. TabICLv2 offers permissively licensed weights; recent TabPFN checkpoints require license acceptance and carry non-commercial terms.</li>
+        <li><a href="https://huggingface.co/amazon/chronos-3-mini">Chronos-3 Mini</a> for optional temporal ensemble weighting: forecast each base model’s out-of-sample per-date CORR using only scores whose labels have matured at the decision date; compare with equal weights and exponentially weighted past model skill.</li>
+        <li>Optional forecasting alternatives: <a href="https://github.com/google-research/timesfm">TimesFM</a> and <a href="https://github.com/PriorLabs/tabpfn-time-series">TabPFN-TS</a>.</li>
+      </ul>
+      <h3>Assignment 2 — Search and optimization</h3>
+      <ul>
+        <li><a href="https://optuna.org/">Optuna</a> for conventional hyperparameter search under a fixed evaluation budget.</li>
+        <li><a href="https://github.com/autogluon/autogluon">AutoGluon</a> for an optional AutoML and ensembling baseline.</li>
+        <li><a href="https://github.com/gepa-ai/gepa">GEPA</a> for prompt optimization with evaluator feedback.</li>
+        <li><a href="https://github.com/SakanaAI/ShinkaEvolve">ShinkaEvolve</a> for LLM-guided program evolution with a custom evaluator.</li>
+        <li><a href="https://github.com/google-deepmind/alphaevolve">AlphaEvolve</a> for DeepMind’s minimal public implementation.</li>
+        <li><a href="https://github.com/skydiscover-ai/skydiscover">EvoX / SkyDiscover</a> for experimenting with search-strategy evolution.</li>
+        <li><a href="https://arxiv.org/abs/2606.26173" target="_blank" rel="noopener noreferrer">AlgoEvolve</a> as the course’s research reference for evolving mutation prompts.</li>
+        <li><a href="https://github.com/stanford-iris-lab/meta-harness">Meta-Harness</a>, <a href="https://github.com/wecoai/aideml">AIDE</a>, and <a href="https://github.com/facebookresearch/HyperAgents">HyperAgents</a> as public reference implementations for harness optimization and agentic ML engineering.</li>
+      </ul>
+      <h3>Interactive reasoning</h3>
+      <ul><li><a href="https://github.com/arcprize/ARC-AGI">ARC-AGI-3 Python toolkit</a> for independent exploration of interactive environments.</li></ul>
     </section>
 
     <section id="references" aria-labelledby="references-title">
@@ -124,6 +162,9 @@
         <li id="ref-48">Hubert et al., <a href="https://doi.org/10.1038/s41586-025-09833-y" target="_blank" rel="noopener noreferrer">Olympiad-level formal mathematical reasoning with reinforcement learning (AlphaProof)</a> · Nature, 2026</li>
         <li id="ref-49">Tsoukalas et al., <a href="https://doi.org/10.1126/science.aej2213" target="_blank" rel="noopener noreferrer">Advancing mathematics research with AI-driven formal proof search (AlphaProof Nexus)</a> · Science, 2026</li>
         <li id="ref-50">Jumper et al., <a href="https://doi.org/10.1038/s41586-021-03819-2" target="_blank" rel="noopener noreferrer">Highly accurate protein structure prediction with AlphaFold</a> · Nature, 2021</li>
+        <li id="ref-51">Hollmann et al., <a href="https://doi.org/10.1038/s41586-024-08328-6" target="_blank" rel="noopener noreferrer">Accurate predictions on small data with a tabular foundation model (TabPFN)</a> · Nature, 2025</li>
+        <li id="ref-52">Qu et al., <a href="https://proceedings.mlr.press/v306/qu26a.html" target="_blank" rel="noopener noreferrer">TabICLv2: A Better, Faster, Scalable, and Open Tabular Foundation Model</a> · ICML, 2026</li>
+        <li id="ref-53">Amazon Science, <a href="https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language" target="_blank" rel="noopener noreferrer">Introducing Chronos-3: Steering forecasts with natural language</a> · Official model release, 2026</li>
       </ol>
       <div id="ref-n" class="resource-box"><h3>[N] Numerai Classic resources</h3><ul><li><a href="https://numer.ai/data">Dataset downloads</a></li><li><a href="https://docs.numer.ai/numerai-tournament/data">Data documentation</a></li><li><a href="https://docs.numer.ai/numerai-tournament/scoring">Scoring</a></li><li><a href="https://docs.numer.ai/numerai-tournament/submissions">Live submissions</a></li></ul></div>
       <div id="ref-a" class="resource-box">
